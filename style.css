@@ -1,0 +1,114 @@
+
+* {
+    margin:  0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #E0E2DB;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #f5f5f0;
+    padding: 20px;
+}
+
+.main-card {
+  
+    width: 100%;
+    max-width: 1000vh;
+    min-height: 800px;
+    background: #DFA81F;
+    border: 3px solid #343430;
+    border-radius: 25px;
+    padding: 45px;
+    color:#191716; 
+    overflow: hidden;
+    position: relative;
+}
+
+.card-grid {
+    display: flex;
+    flex-direction: column;
+    /* border: 2px solid red; */
+    gap: 85px;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 1px;
+    border-bottom: 3px solid #343430;
+    padding-bottom: 20px;
+}
+
+.bt {
+    background: transparent;
+    border: 1px solid transparent;
+    color:#191716;
+    padding: 11px 22px;
+    border-radius: 30px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.bt:hover {
+    color: #ffffff;
+    border-color: #000000;
+}
+
+.bt.active {
+    background: #191716;
+    color:  #f5f5f0;
+    font-weight: 600;
+}
+
+.title {
+    font-size: 100px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    line-height: 1.02;
+    letter-spacing: -2.5px;
+    font-weight: 800;
+    margin-bottom: 50px;
+    /* border: 2px solid red; */
+}
+
+.des {
+    color: #000000;
+    font-size: 20px;
+    line-height: 1.8;
+    max-width: 500px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    /* border: 2px solid red; */
+}
+
+
+.content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    /* border: 2px solid rgb(0, 163, 95); */
+}
+
+.MyIMAGE {
+   /* border: 2px solid red; */
+    position: absolute;
+    bottom: 0;
+    right: 45px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+}
+
+.MyIMAGE img {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    object-fit: contain;
+}
